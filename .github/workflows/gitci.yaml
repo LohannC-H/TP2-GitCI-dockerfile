@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v2
       - name: Run Super-Linter
         uses: github/super-linter@v3.17.0
         # uses: super-linter/super-linter@v9.0.0
