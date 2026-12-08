@@ -12,7 +12,7 @@ jobs:
       # contents permission to clone the repository
       contents: read
       packages: read
-
+      statuses: write
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
