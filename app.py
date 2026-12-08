@@ -1,6 +1,7 @@
 import os
+
 import psycopg2
-from flask import Flask, render_template, request, jsonify
+from flask import Flask, jsonify, render_template, request
 from psycopg2.extras import RealDictCursor
 
 app = Flask(__name__)
