@@ -7,7 +7,7 @@ ENV POSTGRES_PASSWORD=userpassword
 # garder données après suppression des conteneurs
 VOLUME /var/lib/postgresql/data
 
-EXPOSE 5432
+EXPOSE 5433
 
 HEALTHCHECK --interval=10s --timeout=5s --start-period=15s --retries=5 \
   CMD pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB" || exit 1
