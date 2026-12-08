@@ -77,10 +77,10 @@
     <div class="container">
         <h1>🛒 Ma Liste</h1>
         <div class="input-group">
-            <input type="text" id="itemInput" placeholder="Ajouter un article...">
+            <input type="text" id="item-input" placeholder="Ajouter un article...">
             <button onclick="addItem()">Ajouter</button>
         </div>
-        <ul id="itemList"></ul>
+        <ul id="item-list"></ul>
     </div>
 
     <script>
@@ -88,7 +88,7 @@
             try {
                 const res = await fetch("/api/items");
                 const items = await res.json();
-                const list = document.getElementById("itemList");
+                const list = document.getElementById("item-list");
                 list.innerHTML = "";
                 if (items.length === 0) {
                     list.innerHTML = '<li class="empty">La liste est vide</li>';
@@ -105,7 +105,7 @@
         }
 
         async function addItem() {
-            const input = document.getElementById("itemInput");
+            const input = document.getElementById("item-input");
             const name = input.value.trim();
             if (!name) return;
             try {
@@ -121,7 +121,7 @@
             }
         }
 
-        document.getElementById("itemInput").addEventListener("keypress", function (e) {
+        document.getElementById("item-input").addEventListener("keypress", function (e) {
             if (e.key === "Enter") addItem();
         });
 
