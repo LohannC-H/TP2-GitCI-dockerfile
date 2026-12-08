@@ -1,0 +1,22 @@
+#Backend Flask simple pour la liste de courses
+FROM python:3.11-slim
+
+WORKDIR /app
+
+#dépendances Python
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+
+COPY app.py .
+COPY templates/index.html templates/index.html
+
+#fonfig base PostgreSQL (lien via docker-compose)
+ENV DB_HOST=db
+ENV DB_NAME=shopping_db
+ENV DB_USER=app_user
+ENV DB_PASSWORD=userpassword
+
+EXPOSE 5000
+
+CMD ["python", "app.py"]
