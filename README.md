@@ -25,12 +25,12 @@ docker compose up --build -d
 
 ## Accès
 
-- Site web : <url>http://localhost:8080</url>
+- Site web : <http://localhost:8080>
 - PostgreSQL : localhost:5433 (user: `app_user`, db: `shopping_db`)
 
 ## Fonctionnement
 
-1. Ouvrez <url>http://localhost:8080</url>
+1. Ouvrez <http://localhost:8080>
 2. Tapez un article dans le champ et validez -> mais pas de fonction delete.
 3. L'article apparaît immédiatement dans la liste ci-dessous (mise à jour en temps réel via l'API)
 4. Fermez le navigateur ou redémarrez les conteneurs : la liste est conservée grâce au volume `db_data`
